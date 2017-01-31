@@ -1,5 +1,5 @@
 
-**Due: Feb. 2nd, 2017 before 10:00AM**
+**Due: Feb. 7th, 2017 before 10:00AM**
 
 ## Make a project site for all HW
 Create a ["GitHub Pages" project site](https://pages.github.com/#project-site)
