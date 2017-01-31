@@ -47,6 +47,8 @@ Further specifications for the page:
 └── index.html
 ```
 
+NOTE: If you need a refresher on Responsive Web Design, look at the [google course](https://developers.google.com/web/fundamentals/design-and-ui/responsive/)
+
 ## Write your README.md
 The final part of this assignment is writing a README.md. This week, you need to write two README.md files.
 
