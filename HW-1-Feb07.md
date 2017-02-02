@@ -1,5 +1,5 @@
 
-**Due: Feb. 2nd, 2017 before 10:00AM**
+**Due: Feb. 7th, 2017 before 10:00AM**
 
 ## Make a project site for all HW
 Create a ["GitHub Pages" project site](https://pages.github.com/#project-site)
@@ -46,6 +46,8 @@ Further specifications for the page:
 │   └── README.md
 └── index.html
 ```
+
+NOTE: If you need a refresher on Responsive Web Design, look at the [google course](https://developers.google.com/web/fundamentals/design-and-ui/responsive/)
 
 ## Write your README.md
 The final part of this assignment is writing a README.md. This week, you need to write two README.md files.
