@@ -1,6 +1,15 @@
 
 **Due: Feb. 7th, 2017 before 10:00AM**
 
+
+NOTE: This is in addition to your HW.
+
+## Reading
+- [Ch 12 - JavaScript and the Browser, from "Eloquent JavaScript"](http://eloquentjavascript.net/12_browser.html)
+- [Ch 13 - The Document Object Model, from "Eloquent JavaScript"](http://eloquentjavascript.net/13_dom.html)
+
+
+
 ## Make a project site for all HW
 Create a ["GitHub Pages" project site](https://pages.github.com/#project-site)
 

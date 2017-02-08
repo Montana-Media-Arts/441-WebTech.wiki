@@ -1,0 +1,22 @@
+
+_Due February 13th, 2017 before class starts_
+
+# Coding Exercises
+
+Please work on the following coding exercises.
+
+## 1. A Countdown Timer
+
+- Write code that will count down from 20 in 5 seconds.
+- This counter start the minute the page is loaded.
+- The counter should be displayed on an element at the top of the page that says "Countdown Timer", then on a new line "Time left - XX". The 'XX' should represent the current count number.
+- The background-color of the element should be green during the countdown, and turn red at the conclusion.
+- Likewise, the text should say, "countdown done!" at the completion.
+
+NOTE: Please note, that you _must_ use an anonymous function with `setTimer()` and `setInterval`; even if calling another function. For example,
+
+```javascript
+setTimeout( function(){timer()}, 250 );
+```
+
+## 2.
