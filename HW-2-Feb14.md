@@ -1,5 +1,5 @@
 
-_Due February 13th, 2017 before class starts_
+_Due February 14th, 2017 before class starts_
 
 # Coding Exercises
 

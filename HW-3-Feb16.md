@@ -1,5 +1,4 @@
-
-_Due February 15th, 2017 before class starts_
+_Due February 16th, 2017 before class starts_
 
 
 # Choose Your Own Adventure
@@ -20,7 +19,7 @@ You are to write a "choose your own adventure" type story. In case you do not kn
 - You should leverage the `setTimeout()` function to create a couple changing elements after the "reader" selects a path.
 - Your page does not necessarily need to be responsive. You are welcome to specify at the top of the page the "ideal device for viewing".
 - You will likely need to use css pseudo-methods.
-- Finally, one of the characters names should be set by the reader at the begining of the story. 
+- Finally, one of the characters names should be set by the reader at the begining of the story.
 
 
 In addition to the specs listed above, you will be marked down for sloppy code. This means that;
