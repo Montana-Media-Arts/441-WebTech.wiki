@@ -19,4 +19,4 @@ NOTE: Please note, that you _must_ use an anonymous function with `setTimer()` a
 setTimeout( function(){timer()}, 250 );
 ```
 
-## 2.
+<!-- ## 2. -->
