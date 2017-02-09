@@ -35,6 +35,7 @@ You will want to review functions and methods that;
 - Allow you to select HTML elements. -> `document.getElementsByTagName('');` & `document.getElementById('')`
 - Allow you to register "event listeners". -> `button.addEventListener("click", function() {});`, `addEventListener("keydown", function(event) {})`, & `<button onclick="jsCode()">`
 - Allow you to create nodes. -> `document.createTextNode("")`
+- You should probably just check out the [JS Node class](https://developer.mozilla.org/en-US/docs/Web/API/Node).
 
 
 # SUBMISSIONS
