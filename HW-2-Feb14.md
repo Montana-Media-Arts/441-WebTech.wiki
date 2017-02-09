@@ -23,10 +23,12 @@ setTimeout( function(){timer()}, 250 );
 
 Please make your work resemble the following as closely as possible. (This includes action, position, style, color, font, etc).
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/FDxtoaAWYNI" frameborder="0" allowfullscreen></iframe>
+[Example Video Link](https://youtu.be/FDxtoaAWYNI)
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/FDxtoaAWYNI" frameborder="0" allowfullscreen="true"></iframe>
 
 
 
 # SUBMISSIONS
 
-- 
+-
