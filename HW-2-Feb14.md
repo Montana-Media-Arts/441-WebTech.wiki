@@ -19,4 +19,15 @@ NOTE: Please note, that you _must_ use an anonymous function with `setTimer()` a
 setTimeout( function(){timer()}, 250 );
 ```
 
+### Example
+
+Please make your work resemble the following as closely as possible. (This includes action, position, style, color, font, etc).
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/FDxtoaAWYNI" frameborder="0" allowfullscreen></iframe>
+
 <!-- ## 2. -->
+
+
+# SUBMISSIONS
+
+- 
