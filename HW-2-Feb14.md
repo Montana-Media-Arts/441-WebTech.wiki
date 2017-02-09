@@ -25,7 +25,6 @@ Please make your work resemble the following as closely as possible. (This inclu
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/FDxtoaAWYNI" frameborder="0" allowfullscreen></iframe>
 
-<!-- ## 2. -->
 
 
 # SUBMISSIONS
