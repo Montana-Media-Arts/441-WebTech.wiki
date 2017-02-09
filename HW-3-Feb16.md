@@ -5,7 +5,13 @@ _Due February 16th, 2017 before class starts_
 
 You are to write a "choose your own adventure" type story. In case you do not know, this is where the story "forks" at multiple points, allowing the "reader" to choose their own path through the story. If you have questions, do a google search.
 
-#### Specs
+### Reading
+
+In addition to the coding part of the assignment, please also read the following article as a way of refreshing yourself on "choose your own" stories and their possibilities with audiences.
+
+[Khatchadourian, Raffi. "Alternate Endings" _The New Yorker_. January 30th, 2017.](http://www.newyorker.com/magazine/2017/01/30/alternate-endings)
+
+### Specs
 
 - Create a single web page (i.e. 1 url that does not change or reload)
 - You can use html, css, and javascript. However, the majority of the work should be completed through js coding.
