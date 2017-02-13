@@ -102,7 +102,7 @@ _Please edit this page and submit links to your homework here_
 
 - Nic Goodrich; [Homepage] (https://goodrichnic.github.io/441-Coursework/), [README Response](https://github.com/goodrichnic/goodrichnic.github.io/tree/master/441-Coursework)
 
--Kyle GUstafson; [Homepage](https://sn0wh0use.github.io/441-web-design/)
+- Kyle GUstafson; [Homepage](https://sn0wh0use.github.io/441-web-design/)
 
 - Colby Lorch; [Homepage] (https://colbyjackl.github.io/441/) <br>
  [README Response](https://github.com/ColbyJackL/441/blob/master/HW1readme.md)
