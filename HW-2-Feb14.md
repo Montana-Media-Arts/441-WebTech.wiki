@@ -33,4 +33,4 @@ Please make your work resemble the following as closely as possible. (This inclu
 
 - Cheyanne Flickinger; [Assignment](https://cefstudio.github.io/441-work/CountdownTimer), [README Response](https://github.com/CEFSTUDIO/441-work/blob/master/HW-2-README.md)
 - Nic Goodrich: [Assignment](https://goodrichnic.github.io/441-Coursework/countdownTimer.html), [README](https://github.com/goodrichnic/goodrichnic.github.io/tree/master/441-Coursework/HW-2-Response)
-- Brandon Rolquin: [Assignment](https://Br0210.github.io/441-work/counter.html), [README](https://github.com/Br0210/441-work/blob/master/READMEHW2.md)
+- Brandon Rolquin: [Assignment](https://br0210.github.io/441-work/HW-2/counter.html), [README](https://github.com/Br0210/441-work/tree/master/HW-2)
