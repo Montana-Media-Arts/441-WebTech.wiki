@@ -25,7 +25,10 @@ Please make your work resemble the following as closely as possible. (This inclu
 
 [Example Video Link](https://youtu.be/FDxtoaAWYNI)
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/FDxtoaAWYNI" frameborder="0" allowfullscreen="true"></iframe>
+
+https://www.youtube.com/edit?video_id=FDxtoaAWYNI&video_referrer=watch
+
+
 
 
 
