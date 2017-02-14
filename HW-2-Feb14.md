@@ -29,6 +29,10 @@ Please make your work resemble the following as closely as possible. (This inclu
 
 
 
+# Resources
+
+- [a good js and timer function vid](http://www.developphp.com/video/JavaScript/Countdown-Timer-Tutorial-setTimeout-clearTimeout)
+
 # SUBMISSIONS
 
 - Cheyanne Flickinger; [Assignment](https://cefstudio.github.io/441-work/CountdownTimer), [README Response](https://github.com/CEFSTUDIO/441-work/blob/master/HW-2-README.md)
