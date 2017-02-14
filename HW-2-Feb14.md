@@ -25,8 +25,7 @@ Please make your work resemble the following as closely as possible. (This inclu
 
 [Example Video Link](https://youtu.be/FDxtoaAWYNI)
 
-
-https://www.youtube.com/edit?video_id=FDxtoaAWYNI&video_referrer=watch
+https://youtu.be/FDxtoaAWYNI
 
 
 
