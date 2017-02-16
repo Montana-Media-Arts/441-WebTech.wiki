@@ -50,3 +50,4 @@ You will want to review functions and methods that;
 - Nic Goodrich: [Assignment](https://goodrichnic.github.io/441-Coursework/Choose%20Your%20Own%20Adventure/chooseYourAdventure.html), [README Response](https://github.com/goodrichnic/goodrichnic.github.io/tree/master/441-Coursework/Choose%20Your%20Own%20Adventure)
 - Brandon Rolquin: [Assignment](https://Br0210.github.io/441-work/HW-3/adventure.html)[README](https://github.com/Br0210/441-work/tree/master/HW-3)
 
+- Mariah Forbes: [Asignment](https://mf217126.github.io/441work/HW3_response/story.html)[README](https://mf217126.github.io/441work/HW3_response/README.md)
