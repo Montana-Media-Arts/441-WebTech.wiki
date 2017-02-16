@@ -42,4 +42,4 @@ https://youtu.be/FDxtoaAWYNI
 - Brandon Rolquin: [Assignment](https://br0210.github.io/441-work/HW-2/counter.html), [README](https://github.com/Br0210/441-work/tree/master/HW-2)
 - Mariah Forbes: [Assingment] (https://mf217126.github.io/441work/HW2_response/countdown.html), [README](https://github.com/mf217126/441work/tree/master/HW2_response)
 - Colby Lorch: [Assingment] (https://colbyjackl.github.io/441/week2Timer/Timer.html) <br>
- [README](https://github.com/)
+ [README](https://github.com/ColbyJackL/441/blob/master/week2Timer/readMe.md)
