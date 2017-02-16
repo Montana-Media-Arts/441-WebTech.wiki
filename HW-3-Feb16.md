@@ -46,3 +46,5 @@ You will want to review functions and methods that;
 
 # SUBMISSIONS
 - Cheyanne Flickinger: [Assignment](https://cefstudio.github.io/441-work/Adventure), [README Response](https://github.com/CEFSTUDIO/441-work/blob/master/HW-3-README.md)
+- kyle gustafson: [Assignment](https://sn0wh0use.github.io/441-web-design/cyoa.html), [README Response](https://github.com/SN0WH0USE/441-web-design/blob/master/CYOAREADME.md)
+
