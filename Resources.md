@@ -3,6 +3,7 @@ _Feel free to add resources for the class here_
 ## Education Resources (Books, etc)
 - [Eloquent JavaScript; Second Edition - By Marijn Havebeke](http://eloquentjavascript.net)
 - [learn-js.org](http://www.learn-js.org)
+- [Muzli Design Pool (lots of cool websites)] (https://muz.li/)
 
 
 ## Dev Tools
