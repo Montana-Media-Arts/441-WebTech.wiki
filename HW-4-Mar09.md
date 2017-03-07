@@ -138,6 +138,11 @@ When the user enters `exit` that app should exit.
 You are required to use the readline module to create a interface for stdin/stdout.
 
 
+# Weekly Readme.md
+
+So in addition to the homework files, you should write a readme, or short technical description of your process, trials, triumphs, etc. 
+
+
 # SUBMISSIONS
 
 When you are finished, provide a link to the HW-4 directory in your git repo.
