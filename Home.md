@@ -18,3 +18,6 @@ A big part of learning in this course is learning from each other. So share your
 
 ## Resources
 Please feel free to edit the [Resources Wiki Page](https://github.com/Montana-Media-Arts/441-web-technologies/wiki/Resources) with resources that others in the class might find helpful. If you do this, please also add a new issue in order to let everyone know. 
+
+[Gabrielle Tusberg Live Link](https://gabrielletusberg.github.io/441/HW1/)
+[Gabrielle Tusberg Github](https://github.com/GabrielleTusberg/441/tree/master/HW1)
